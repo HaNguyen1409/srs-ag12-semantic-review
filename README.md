@@ -1,6 +1,6 @@
 # srs-ag12-semantic-review
 
-**AG-12** · Agent Node · phiên bản **1.1.0** · giấy phép MIT
+**AG-12** · Agent Node · phiên bản **1.2.0** · giấy phép MIT
 
 > Vietnamese-language Claude skill — one independent, reusable service of the SRS-SOP agent pipeline. Machine-readable contract: [`skill.json`](skill.json).
 
@@ -23,12 +23,12 @@ Skill là một dịch vụ độc lập, ghép lỏng: nhận đầu vào và t
 **Claude Code** — clone đúng phiên bản vào thư mục skill:
 
 ```bash
-git clone --branch v1.1.0 https://github.com/HaNguyen1409/srs-ag12-semantic-review.git ~/.claude/skills/srs-ag12-semantic-review
+git clone --branch v1.2.0 https://github.com/HaNguyen1409/srs-ag12-semantic-review.git ~/.claude/skills/srs-ag12-semantic-review
 ```
 
 Nâng cấp: `git -C ~/.claude/skills/srs-ag12-semantic-review fetch --tags && git -C ~/.claude/skills/srs-ag12-semantic-review checkout v<phiên-bản-mới>`.
 
-**claude.ai / Claude Desktop** — tải `srs-ag12-semantic-review-v1.1.0.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag12-semantic-review/releases) rồi tải lên ở phần Skills trong cài đặt.
+**claude.ai / Claude Desktop** — tải `srs-ag12-semantic-review-v1.2.0.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag12-semantic-review/releases) rồi tải lên ở phần Skills trong cài đặt.
 
 **Cả bộ** — xem [`srs-sop-skills`](https://github.com/HaNguyen1409/srs-sop-skills) (cài toàn bộ skill theo phiên bản đã khoá).
 

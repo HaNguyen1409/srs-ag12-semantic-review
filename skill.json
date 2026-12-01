@@ -1,7 +1,7 @@
 {
   "$schema_version": 1,
   "name": "srs-ag12-semantic-review",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "node_id": "AG-12",
   "kind": "agent",
   "summary": "Agent Node AG-12 (Bước 22 SOP viết SRS): rà soát SRS với góc nhìn dev mới, tìm mơ hồ, mâu thuẫn, yêu cầu không kiểm thử được, lệch SRS–prototype và thiếu dữ kiện; chấm mức độ, kết luận ĐẠT/KHÔNG ĐẠT, chỉ chặn với Blocker.",
